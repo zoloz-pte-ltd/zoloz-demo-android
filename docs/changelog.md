@@ -4,6 +4,24 @@ All notable changes, such as SDK releases, updates and fixes, are documented in 
 + note: when you update new version, you also need to check the latest proguard file 
 + https://docs.zoloz.com/zoloz/saas/integration/neug2p#G6ZlO
 
+## Version 2.3.0.261125100851
++ Add document full-process video capture for Real ID & IDR
++ Fix NFC passport reading failure and version rollback on SCB
++ Fix "Unable to start activity" crash in module-bio (Vantage)
++ Fix ZIM upload timeout code 97 not mapped to network family
++ Fix black screen after photo selection and white face guide page in zdoc-capture
++ Fix camera freeze after liveness on SM-A5260 (RealID/Airstar)
++ Fix crash on Android 6 low-end devices
++ Generate zdoc dynamic resource keep rules, compatible with AGP 9 resource shrinking
++ Update face base model assets to 1.0.2
+
+## Version  2.2.9.261111145551
++ Integrate device fingerprint SDK for Android eKYC
++ Fix device fingerprint init and OAID collection blocking main thread, JNI encoding and malformed DER certificate crash
++ Harden face voice broadcast, fix missing-resource alert in Connect flow and hasVoice threshold
++ Fix black preview screen after QR scan fallback to manual capture in RealId & IDR
++ Remove deprecated NdkCamera code from SDK
+
 ## Version  2.2.8.261029095929
 + Fix NFC invalid context causing no callback to SDK
 + Fix zimInitResp crash on initialization failure
