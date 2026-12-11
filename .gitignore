@@ -8,4 +8,5 @@ app/build/
 
 local.properties
 .project
-
+.DS_Store
+.gradle.properties

@@ -4,6 +4,16 @@ All notable changes, such as SDK releases, updates and fixes, are documented in 
 + note: when you update new version, you also need to check the latest proguard file 
 + https://docs.zoloz.com/zoloz/saas/integration/neug2p#G6ZlO
 
+## Version 2.3.1.261210101813
++ Integrate strong-typed device fingerprint and upgrade partner SDK dependencies
++ Upgrade dtsecurity merchant header fingerprint SDK and clean up legacy AAR
++ Upgrade toyger native dependency and fix JNI crashes in HK wallet flows
++ Fix Android 6 low-version crash and zdoc crash issues
++ Fix TimestampListener NPE under concurrent access
++ Fix missing face video in ABMB flow
++ Harden voice broadcast locale handling and missing-resource alerts
++ Improve face model loading compatibility with legacy merged assets
+
 ## Version 2.3.0.261125100851
 + Add document full-process video capture for Real ID & IDR
 + Fix NFC passport reading failure and version rollback on SCB
