@@ -67,6 +67,7 @@ dependencies {
     implementation "com.zoloz.android.build:xnn:${zolozKitVersion}"
     implementation "com.zoloz.android.build:faceguard:${zolozKitVersion}"
     implementation "com.zoloz.android.build:apsecurity:${zolozKitVersion}"
+    implementation "com.zoloz.android.build:devicefp:${zolozKitVersion}"
 
     //if need NFC Reader, add below implementation
     implementation "com.zoloz.android.build:znfc:${zolozKitVersion}"
