@@ -4,6 +4,15 @@ All notable changes, such as SDK releases, updates and fixes, are documented in 
 + note: when you update new version, you also need to check the latest proguard file 
 + https://docs.zoloz.com/zoloz/saas/integration/neug2p#G6ZlO
 
+## Version 2.3.2.261228100903
++ Add button-confirm mode and new response fields for VideoVerify
++ Optimize multi-action frame caching for Android SDK
++ Fix ZDoc Toyger init failure retry storm that flooded SYSTEM_ERROR per case
++ Fix NoSuchMethodError in scan AAR caused by DialogHelper.alert return-value change
++ Fix NPE on BioServiceManager singleton in BaseCameraPermissionActivity
++ Dedupe identical SYSTEM_ERROR reports and add backoff for upload retries
++ Improve Pixel Fold verification experience in webc-lite
+
 ## Version 2.3.1.261210101813
 + Integrate strong-typed device fingerprint and upgrade partner SDK dependencies
 + Upgrade dtsecurity merchant header fingerprint SDK and clean up legacy AAR
